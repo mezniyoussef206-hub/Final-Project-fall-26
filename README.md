@@ -1,1 +1,2 @@
 # Final-Project-fall-26
+I started by cleaning the NASDAQ historical stock data for Apple from 2016 to 2026. I checked for missing values, sorted the dates, and calculated daily returns using closing prices. Then, I split the dataset into two parts: 2016–2024 for training and 2025–2026 for testing. I used an ARIMA(0,0,1) model to forecast future daily returns. I evaluated the model using Mean Absolute Error (MAE) and compared the predicted returns with the actual returns. The results showed that ARIMA had limited ability to predict Apple's daily stock returns.
